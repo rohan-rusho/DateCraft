@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DateCraft</string>
+    <string-array name="date_formats">
+        <item>YYYY-MM-DD</item>
+        <item>MM/DD/YY</item>
+        <item>DD MMM YYYY</item>
+        <item>MMMM d, yyyy</item>
+        <item>Custom: DD-MM-YYYY</item>
+    </string-array>
+</resources>
